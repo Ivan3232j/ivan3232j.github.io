@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Иван — разработчик игр и веба</title>
+<title>Иван — разработчик игр, веба и автоматизации</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<meta name="description" content="Иван делает браузерные 3D-игры и проекты на Roblox, веб-инструменты и автоматизацию и учит детей программировать.">
+<meta name="description" content="Иван делает браузерные 3D-игры и проекты на Roblox, веб-инструменты и автоматизацию, ведёт ежемесячную поддержку автоматизации в переписке и учит детей программировать.">
 <link rel="canonical" href="https://ivandenisov.pages.dev/ru/">
 <link rel="alternate" hreflang="en" href="https://ivandenisov.pages.dev/">
 <link rel="alternate" hreflang="ru" href="https://ivandenisov.pages.dev/ru/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Иван — разработчик игр и веба">
-<meta property="og:description" content="Браузерные 3D-игры и проекты на Roblox, веб-инструменты и автоматизация, курсы программирования для детей.">
+<meta property="og:title" content="Иван — разработчик игр, веба и автоматизации">
+<meta property="og:description" content="Браузерные 3D-игры и проекты на Roblox, веб-инструменты и автоматизация, ежемесячная поддержка автоматизации в переписке, курсы программирования для детей.">
 <meta property="og:url" content="https://ivandenisov.pages.dev/ru/">
 <meta property="og:image" content="https://ivandenisov.pages.dev/img/dirt-freeroam.jpg">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Иван — разработчик игр и веба">
-<meta name="twitter:description" content="Браузерные 3D-игры и проекты на Roblox, веб-инструменты и автоматизация, курсы программирования для детей.">
+<meta name="twitter:title" content="Иван — разработчик игр, веба и автоматизации">
+<meta name="twitter:description" content="Браузерные 3D-игры и проекты на Roblox, веб-инструменты и автоматизация, ежемесячная поддержка автоматизации в переписке, курсы программирования для детей.">
 <meta name="twitter:image" content="https://ivandenisov.pages.dev/img/dirt-freeroam.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -163,13 +163,25 @@
   .services ul { padding-left: 20px; margin: 0 0 16px; }
   .services li { margin-bottom: 8px; }
 
+  .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0 0 28px; }
+  .plan { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 16px 18px; }
+  .plan h3 { font-size: 20px; margin: 0 0 4px; }
+  .plan .price { font-size: 28px; font-weight: 700; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .plan .price span { font-size: 15px; font-weight: 500; color: var(--muted); }
+  .plan ul { padding-left: 18px; margin: 0; color: var(--muted); }
+  .plan li { margin-bottom: 6px; }
+  .cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px 32px; margin: 0 0 28px; }
+  .cases h3 { font-size: 19px; }
+  .cases p { margin: 0 0 6px; color: var(--muted); }
+  .note { color: var(--muted); max-width: 46em; }
+
   h2.sub { margin-top: 48px; }
   footer { padding: 56px 0 72px; border-top: 1px solid var(--line); }
 
   @media (max-width: 800px) {
     .hero, .proj { grid-template-columns: 1fr; }
     .hero { padding-top: 48px; gap: 32px; }
-    .skills, .others { grid-template-columns: 1fr; }
+    .skills, .others, .plans, .cases { grid-template-columns: 1fr; }
     .tree button { padding-top: 8px; padding-bottom: 8px; }
     .wrap { padding-left: 16px; padding-right: 16px; }
     .lang { right: 16px; }
@@ -185,10 +197,11 @@
   <header class="hero">
     <div>
       <h1>Иван</h1>
-      <p class="lead">Разработчик игр и веба. Делаю браузерные 3D-игры и проекты на Roblox, веб-инструменты и автоматизацию — и учу детей программировать.</p>
+      <p class="lead">Разработчик игр, веба и автоматизации. Делаю браузерные 3D-игры и проекты на Roblox, веб-инструменты и автоматизацию, поддерживаю сценарии n8n, Make и CRM — и учу детей программировать.</p>
       <div class="btns">
         <a class="btn main" href="https://t.me/dj32j32j">Написать в Telegram</a>
         <a class="btn" href="mailto:ivan.denisov.dev@outlook.com">Почта</a>
+        <a class="btn" href="#automation">Бесплатный аудит автоматизации</a>
         <a class="btn" href="https://github.com/ivan3232j">GitHub</a>
         <a class="btn" href="https://www.roblox.com/users/6083151448/profile">Профиль Roblox</a>
       </div>
@@ -219,6 +232,7 @@
         <li><button class="d2" data-go="audit"><span class="ico i-script"></span>MigrationAudit</button></li>
         <li><button class="d2" data-go="paper"><span class="ico i-model"></span>PaperWorkshop</button></li>
         <li><button class="d1" data-go="other"><span class="ico i-folder"></span>OtherProjects</button></li>
+        <li><button data-go="automation"><span class="ico i-script"></span>Automation</button></li>
         <li><button data-go="skills"><span class="ico i-folder"></span>Skills</button></li>
         <li><button data-go="services"><span class="ico i-folder"></span>Services</button></li>
         <li><button data-go="exp"><span class="ico i-folder"></span>Experience</button></li>
@@ -443,6 +457,86 @@
     </div>
   </section>
 
+  <section id="automation">
+    <h2>Автоматизация</h2>
+    <p class="intro">Ежемесячная поддержка для небольших агентств и интернет-магазинов. Беру на себя сценарии n8n и Make, интеграции с CRM, ботов и небольшие правки, затем присылаю месячный отчёт. Общение только письменно и асинхронно. Оплата — ежемесячный счёт.</p>
+
+    <h3>Что входит</h3>
+    <div class="services">
+      <ul>
+        <li>Поддержка существующих сценариев n8n, Make и CRM</li>
+        <li>Боты и небольшие правки интеграций</li>
+        <li>Письменный отчёт раз в месяц: что отработало, что сломалось и что я изменил</li>
+        <li>Ответы по почте или в Telegram</li>
+        <li>Бесплатный письменный аудит в начале</li>
+        <li>Отмена с уведомлением за 14 дней</li>
+      </ul>
+    </div>
+
+    <h2 class="sub">Тарифы</h2>
+    <div class="plans">
+      <article class="plan">
+        <h3>Care</h3>
+        <p class="price">$199<span>/мес</span></p>
+        <ul>
+          <li>До 5 сценариев</li>
+          <li>1 небольшая правка в месяц</li>
+          <li>Первый ответ в течение 2 рабочих дней</li>
+        </ul>
+      </article>
+      <article class="plan">
+        <h3>Care Plus</h3>
+        <p class="price">$399<span>/мес</span></p>
+        <ul>
+          <li>До 15 сценариев</li>
+          <li>3 правки в месяц</li>
+          <li>Первый ответ в течение 1 рабочего дня</li>
+        </ul>
+      </article>
+      <article class="plan">
+        <h3>Care Pro</h3>
+        <p class="price">$799<span>/мес</span></p>
+        <ul>
+          <li>До 30 сценариев</li>
+          <li>6 правок в месяц</li>
+          <li>Первый ответ в течение 1 рабочего дня</li>
+          <li>В тот же день — при сбое продаж или оплаты</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note">Каждый тариф начинается с бесплатного письменного аудита. Оплата — ежемесячный счёт. Отмена с уведомлением за 14 дней.</p>
+
+    <h2 class="sub">Смежные работы</h2>
+    <p class="intro">Это мои собственные проекты: выгрузка в CRM, автоматические отчёты и живая викторина для класса.</p>
+    <div class="cases">
+      <article>
+        <h3>Выгрузка учеников в amoCRM</h3>
+        <p>Выгружаю учеников в amoCRM, чтобы списки групп жили в CRM и их не приходилось переносить вручную.</p>
+        <p class="stack">Выгрузка в CRM</p>
+      </article>
+      <article>
+        <h3>Website Migration Audit</h3>
+        <p>Мой инструмент на Playwright/TypeScript сравнивает старый и новый сайт и пишет HTML/PDF-отчёт для клиента с приоритетными исправлениями.</p>
+        <p class="stack">Playwright, TypeScript</p>
+        <p class="links"><a href="https://migration-audit.pages.dev">Открыть</a> · <a href="https://migration-audit.pages.dev/sample-report.pdf">Пример отчёта</a></p>
+      </article>
+      <article>
+        <h3>Python Station / Quiz Battle</h3>
+        <p>Комнаты викторины открываются по PIN через WebSockets на Cloudflare Durable Objects. Очки считает сервер, ученик может переподключиться, режим проверяли на 32 учениках одновременно.</p>
+        <p class="stack">WebSockets, Durable Objects</p>
+        <p class="links"><a href="https://ivan3232j.github.io/python-station-site/">Открыть</a></p>
+      </article>
+    </div>
+    <p class="note">Ещё я сделал Rover Station — учебную платформу с панелью преподавателя: группы, посещаемость, расписание и прогресс, плюс офлайн-Python через Skulpt. Мой AI-пайплайн разработки идёт от GDD к AGENTS.md и TASKS.md, затем реализация, независимая проверка, CHANGELOG и ZIP/релиз, с QA на Playwright и Vitest.</p>
+
+    <h2 class="sub">Бесплатный письменный аудит</h2>
+    <p class="note">Коротко опишите сценарии, которые нужно сопровождать. Я отвечу письменно: что возьму на поддержку и какой тариф подходит.</p>
+    <div class="btns">
+      <a class="btn main" href="mailto:ivan.denisov.dev@outlook.com">Написать на почту за аудитом</a>
+      <a class="btn" href="https://t.me/dj32j32j">Telegram</a>
+    </div>
+  </section>
+
   <section id="other">
     <h2>Другие проекты</h2>
     <div class="others">
@@ -551,8 +645,9 @@ MarketplaceService.ProcessReceipt = processReceipt</code></pre>
         <li>Разработка браузерных игр и портирование на веб-площадки</li>
         <li>Аудит переезда сайта — <a href="https://migration-audit.pages.dev">migration-audit.pages.dev</a></li>
         <li>Веб-инструменты и автоматизация</li>
+        <li>Ежемесячная поддержка автоматизации — <a href="#automation">Care, Care Plus и Care Pro</a></li>
       </ul>
-      <p>Пишите на <a href="mailto:ivan.denisov.dev@outlook.com">ivan.denisov.dev@outlook.com</a> или в <a href="https://t.me/dj32j32j">Telegram</a>.</p>
+      <p>Пишите на <a href="mailto:ivan.denisov.dev@outlook.com">ivan.denisov.dev@outlook.com</a> или в <a href="https://t.me/dj32j32j">Telegram</a> за бесплатным письменным аудитом автоматизации.</p>
     </div>
   </section>
 
@@ -725,6 +820,12 @@ MarketplaceService.ProcessReceipt = processReceipt</code></pre>
       "Mobile": "Flutter",
       "Hosting": "GitHub Pages"
     },
+    "Automation": {
+      "ClassName": "Script",
+      "Plans": "Care, Plus, Pro",
+      "Comms": "Только письменно",
+      "Audit": "Бесплатно, письменно"
+    },
     "Skills": {
       "ClassName": "Folder",
       "Games": "Three.js, Luau, Unity",
@@ -735,7 +836,7 @@ MarketplaceService.ProcessReceipt = processReceipt</code></pre>
       "ClassName": "Folder",
       "Games": "Браузерные порты",
       "Audit": "Переезд сайта",
-      "Tools": "Веб-автоматизация"
+      "Care": "Автоматизация на месяц"
     },
     "Experience": {
       "ClassName": "Folder",

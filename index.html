@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ivan — Game &amp; web developer</title>
+<title>Ivan — Game, web &amp; automation developer</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="description" content="Ivan builds browser 3D games and Roblox experiences, web tools and automation, and teaches kids to code.">
+<meta name="description" content="Ivan builds browser 3D games and Roblox experiences, web tools and automation, offers written-only monthly automation maintenance, and teaches kids to code.">
 <link rel="canonical" href="https://ivandenisov.pages.dev/">
 <link rel="alternate" hreflang="en" href="https://ivandenisov.pages.dev/">
 <link rel="alternate" hreflang="ru" href="https://ivandenisov.pages.dev/ru/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ivan — Game &amp; web developer">
-<meta property="og:description" content="Browser 3D games and Roblox experiences, web tools and automation, and kids' coding courses.">
+<meta property="og:title" content="Ivan — Game, web &amp; automation developer">
+<meta property="og:description" content="Browser 3D games and Roblox experiences, web tools and automation, written-only monthly automation care, and kids' coding courses.">
 <meta property="og:url" content="https://ivandenisov.pages.dev/">
 <meta property="og:image" content="https://ivandenisov.pages.dev/img/dirt-freeroam.jpg">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ivan — Game &amp; web developer">
-<meta name="twitter:description" content="Browser 3D games and Roblox experiences, web tools and automation, and kids' coding courses.">
+<meta name="twitter:title" content="Ivan — Game, web &amp; automation developer">
+<meta name="twitter:description" content="Browser 3D games and Roblox experiences, web tools and automation, written-only monthly automation care, and kids' coding courses.">
 <meta name="twitter:image" content="https://ivandenisov.pages.dev/img/dirt-freeroam.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -163,13 +163,25 @@
   .services ul { padding-left: 20px; margin: 0 0 16px; }
   .services li { margin-bottom: 8px; }
 
+  .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0 0 28px; }
+  .plan { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 16px 18px; }
+  .plan h3 { font-size: 20px; margin: 0 0 4px; }
+  .plan .price { font-size: 28px; font-weight: 700; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .plan .price span { font-size: 15px; font-weight: 500; color: var(--muted); }
+  .plan ul { padding-left: 18px; margin: 0; color: var(--muted); }
+  .plan li { margin-bottom: 6px; }
+  .cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px 32px; margin: 0 0 28px; }
+  .cases h3 { font-size: 19px; }
+  .cases p { margin: 0 0 6px; color: var(--muted); }
+  .note { color: var(--muted); max-width: 46em; }
+
   h2.sub { margin-top: 48px; }
   footer { padding: 56px 0 72px; border-top: 1px solid var(--line); }
 
   @media (max-width: 800px) {
     .hero, .proj { grid-template-columns: 1fr; }
     .hero { padding-top: 48px; gap: 32px; }
-    .skills, .others { grid-template-columns: 1fr; }
+    .skills, .others, .plans, .cases { grid-template-columns: 1fr; }
     .tree button { padding-top: 8px; padding-bottom: 8px; }
     .wrap { padding-left: 16px; padding-right: 16px; }
     .lang { right: 16px; }
@@ -185,10 +197,11 @@
   <header class="hero">
     <div>
       <h1>Ivan</h1>
-      <p class="lead">Game and web developer. I build browser 3D games and Roblox experiences, web tools and automation, and teach kids to code.</p>
+      <p class="lead">Game, web and automation developer. I build browser 3D games and Roblox experiences, web tools and automation, keep n8n, Make and CRM workflows running, and teach kids to code.</p>
       <div class="btns">
         <a class="btn main" href="https://t.me/dj32j32j">Message on Telegram</a>
         <a class="btn" href="mailto:ivan.denisov.dev@outlook.com">Email</a>
+        <a class="btn" href="#automation">Free automation audit</a>
         <a class="btn" href="https://github.com/ivan3232j">GitHub</a>
         <a class="btn" href="https://www.roblox.com/users/6083151448/profile">Roblox profile</a>
       </div>
@@ -219,6 +232,7 @@
         <li><button class="d2" data-go="audit"><span class="ico i-script"></span>MigrationAudit</button></li>
         <li><button class="d2" data-go="paper"><span class="ico i-model"></span>PaperWorkshop</button></li>
         <li><button class="d1" data-go="other"><span class="ico i-folder"></span>OtherProjects</button></li>
+        <li><button data-go="automation"><span class="ico i-script"></span>Automation</button></li>
         <li><button data-go="skills"><span class="ico i-folder"></span>Skills</button></li>
         <li><button data-go="services"><span class="ico i-folder"></span>Services</button></li>
         <li><button data-go="exp"><span class="ico i-folder"></span>Experience</button></li>
@@ -443,6 +457,86 @@
     </div>
   </section>
 
+  <section id="automation">
+    <h2>Automation</h2>
+    <p class="intro">Monthly written-only maintenance for small agencies and e-commerce teams. I look after n8n and Make scenarios, CRM integrations, bots and small fixes, then send a monthly report. Communication is async and in writing. You pay by monthly invoice.</p>
+
+    <h3>What’s included</h3>
+    <div class="services">
+      <ul>
+        <li>Support of existing n8n, Make and CRM workflows</li>
+        <li>Bots and small integration fixes</li>
+        <li>A monthly written report of what ran, what broke and what I changed</li>
+        <li>Written updates by email or Telegram</li>
+        <li>A free written audit at the start</li>
+        <li>Cancel with 14 days’ notice</li>
+      </ul>
+    </div>
+
+    <h2 class="sub">Plans</h2>
+    <div class="plans">
+      <article class="plan">
+        <h3>Care</h3>
+        <p class="price">$199<span>/mo</span></p>
+        <ul>
+          <li>Up to 5 workflows</li>
+          <li>1 small change per month</li>
+          <li>First response within 2 business days</li>
+        </ul>
+      </article>
+      <article class="plan">
+        <h3>Care Plus</h3>
+        <p class="price">$399<span>/mo</span></p>
+        <ul>
+          <li>Up to 15 workflows</li>
+          <li>3 changes per month</li>
+          <li>First response within 1 business day</li>
+        </ul>
+      </article>
+      <article class="plan">
+        <h3>Care Pro</h3>
+        <p class="price">$799<span>/mo</span></p>
+        <ul>
+          <li>Up to 30 workflows</li>
+          <li>6 changes per month</li>
+          <li>First response within 1 business day</li>
+          <li>Same-day response for sales or payment outages</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note">Every plan starts with a free written audit. Payment is by monthly invoice. Cancel with 14 days’ notice.</p>
+
+    <h2 class="sub">Related work</h2>
+    <p class="intro">These are my own projects: CRM export, automated reports, and a live classroom quiz.</p>
+    <div class="cases">
+      <article>
+        <h3>Student export to amoCRM</h3>
+        <p>I export students to amoCRM so class lists can live in the CRM instead of being copied by hand.</p>
+        <p class="stack">CRM export</p>
+      </article>
+      <article>
+        <h3>Website Migration Audit</h3>
+        <p>My Playwright/TypeScript tool compares an old and a new site, then writes a client-ready HTML/PDF report with prioritized fixes.</p>
+        <p class="stack">Playwright, TypeScript</p>
+        <p class="links"><a href="https://migration-audit.pages.dev">Open</a> · <a href="https://migration-audit.pages.dev/sample-report.pdf">Sample report</a></p>
+      </article>
+      <article>
+        <h3>Python Station / Quiz Battle</h3>
+        <p>Quiz rooms join by PIN over WebSockets on Cloudflare Durable Objects. Scoring stays on the server, students can reconnect, and the mode was tested with 32 students at once.</p>
+        <p class="stack">WebSockets, Durable Objects</p>
+        <p class="links"><a href="https://ivan3232j.github.io/python-station-site/">Open</a></p>
+      </article>
+    </div>
+    <p class="note">I also built Rover Station, a learning platform with a teacher dashboard for groups, attendance, schedule and progress, plus offline Python via Skulpt. My AI development pipeline runs from a GDD to AGENTS.md and TASKS.md, then implementation, independent review, CHANGELOG and a ZIP/release, with Playwright and Vitest QA.</p>
+
+    <h2 class="sub">Free written audit</h2>
+    <p class="note">Send a short description of the workflows you want covered. I reply in writing with what I would maintain and which plan fits.</p>
+    <div class="btns">
+      <a class="btn main" href="mailto:ivan.denisov.dev@outlook.com">Email for a free audit</a>
+      <a class="btn" href="https://t.me/dj32j32j">Telegram</a>
+    </div>
+  </section>
+
   <section id="other">
     <h2>Other projects</h2>
     <div class="others">
@@ -551,8 +645,9 @@ MarketplaceService.ProcessReceipt = processReceipt</code></pre>
         <li>Browser game development and porting to web portals</li>
         <li>Website migration audits — <a href="https://migration-audit.pages.dev">migration-audit.pages.dev</a></li>
         <li>Web tools and automation</li>
+        <li>Monthly automation maintenance — <a href="#automation">Care, Care Plus and Care Pro</a></li>
       </ul>
-      <p>Write to <a href="mailto:ivan.denisov.dev@outlook.com">ivan.denisov.dev@outlook.com</a> or <a href="https://t.me/dj32j32j">Telegram</a>.</p>
+      <p>Write to <a href="mailto:ivan.denisov.dev@outlook.com">ivan.denisov.dev@outlook.com</a> or <a href="https://t.me/dj32j32j">Telegram</a> for a free written automation audit.</p>
     </div>
   </section>
 
@@ -610,8 +705,8 @@ MarketplaceService.ProcessReceipt = processReceipt</code></pre>
   var PROPS = {
     "Workspace": {
       "Name": "Ivan",
-      "Role": "Game & web developer",
-      "Also": "Automation, teaching",
+      "Role": "Game, web, automation",
+      "Also": "Teaching",
       "OpenToWork": true
     },
     "BrowserGames": {
@@ -725,6 +820,12 @@ MarketplaceService.ProcessReceipt = processReceipt</code></pre>
       "Mobile": "Flutter",
       "Hosting": "GitHub Pages"
     },
+    "Automation": {
+      "ClassName": "Script",
+      "Plans": "Care, Plus, Pro",
+      "Comms": "Written only",
+      "Audit": "Free, written"
+    },
     "Skills": {
       "ClassName": "Folder",
       "Games": "Three.js, Luau, Unity",
@@ -735,7 +836,7 @@ MarketplaceService.ProcessReceipt = processReceipt</code></pre>
       "ClassName": "Folder",
       "Games": "Browser ports",
       "Audit": "Site migrations",
-      "Tools": "Web automation"
+      "Care": "Monthly automation"
     },
     "Experience": {
       "ClassName": "Folder",
